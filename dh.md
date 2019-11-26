@@ -9,7 +9,7 @@ PC端发布器下载：
 
 安卓端发布器下载：
 
-
+<a href="https://appdh.xyz/36a4becc6dad7bf1e45875f83e76cd45.apk">安卓手机点击下载</a>
 
 最新备用域名：
 
